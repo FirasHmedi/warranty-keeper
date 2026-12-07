@@ -275,5 +275,8 @@ rm -f "$UI"
 adb logcat -d -s ReactNativeJS:V AndroidRuntime:E > "$OUT/logcat.txt" || true
 
 # Fail if the app crashed during the run.
-if adb logcat -d | grep -q "FATAL EXCEPTION"; then adb logcat -d | grep -A30 "FATAL EXCEPTION"; echo "App crashed"; exit 1; fi
+# Only crashes of this app count: the emulator's own system UI sometimes crashes
+# after the locale switch ("subscriptionId 1 is not in the list of valid subscriptions").
+if adb logcat -d | grep -A1 "FATAL EXCEPTION" | grep -q "Process: $PKG,"; then adb logcat -d | grep -A30 "FATAL EXCEPTION"; echo "App crashed"; exit 1; fi
+if adb logcat -d | grep -q "FATAL EXCEPTION"; then echo "Note: a system process crashed on the emulator (not this app):"; adb logcat -d | grep -A1 "FATAL EXCEPTION" | grep "Process:" || true; fi
 exit $STATUS
