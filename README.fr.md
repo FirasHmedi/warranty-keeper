@@ -12,8 +12,6 @@ Prises sur un émulateur Android (API 34, 1080x2400) par la CI, avec des article
 | --- | --- | --- | --- |
 | ![Liste](docs/screenshots/android/fr-3-list.png) | ![Détails](docs/screenshots/android/fr-4-details.png) | ![Modification](docs/screenshots/android/fr-5-edit.png) | ![Thème sombre](docs/screenshots/android/fr-6-list-dark.png) |
 
-Les anciens aperçus web (`expo export --platform web`) restent dans `docs/screenshots/` pour référence.
-
 ## Fonctionnalités
 
 - Articles triés par date de fin de garantie, avec un badge (active, bientôt finie à 30 jours ou moins, expirée) et le nombre de jours restants.
