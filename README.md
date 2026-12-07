@@ -12,8 +12,6 @@ Taken on an Android emulator (API 34, 1080x2400) by the CI workflow, with sample
 | --- | --- | --- | --- |
 | ![List](docs/screenshots/android/en-3-list.png) | ![Details](docs/screenshots/android/en-4-details.png) | ![Edit](docs/screenshots/android/en-5-edit.png) | ![Dark theme](docs/screenshots/android/en-6-list-dark.png) |
 
-The older web previews (`expo export --platform web`) are kept in `docs/screenshots/` for reference.
-
 ## Features
 
 - Items sorted by warranty end date, with a status badge (active, ends soon within 30 days, expired) and the days remaining.
