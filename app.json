@@ -90,7 +90,8 @@
           ]
         }
       ],
-      "./plugins/withWidgetStrings"
+      "./plugins/withWidgetStrings",
+      "expo-status-bar"
     ],
     "experiments": {
       "typedRoutes": false
